@@ -12,6 +12,7 @@ Neste perfil, compartilho projetos acadêmicos e exercícios de desenvolvimento.
   <img align="center" alt="Mu-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
   <img align="center" alt="Mu-Csharp" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg">
 </div>
+<br>
 
 ![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=MuAlves&layout=compact&theme=dark)
 
