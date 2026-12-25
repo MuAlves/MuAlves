@@ -30,3 +30,8 @@ Neste perfil, compartilho projetos acadêmicos e exercícios de desenvolvimento.
 </div>
   
   
+
+
+## Atividade no GitHub
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=MuAlves&theme=dark&locale=pt_BR)](https://git.io/streak-stats)
